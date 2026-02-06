@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuadrados Superpuestos</title>
+    <style>
+        /* Estilos básicos para centrar todo en la pantalla */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0; /* Fondo gris suave para ver mejor el recuadro */
+        }
+
+        /* El contenedor principal (el recuadro blanco con borde rojo) */
+        .lienzo {
+            position: relative; /* Necesario para posicionar los cuadrados adentro */
+            width: 400px;
+            height: 400px;
+            background-color: white;
+            border: 10px solid red; /* El borde rojo grueso */
+            box-sizing: border-box; /* Para que el borde no aumente el tamaño total */
+        }
+
+        /* Estilo común para los cuadrados */
+        .cuadrado {
+            position: absolute; /* Nos permite moverlos libremente dentro del lienzo */
+        }
+
+        /* El cuadrado rojo grande */
+        .rojo {
+            width: 220px;
+            height: 220px;
+            background-color: red;
+            top: 0;
+            left: 0;
+            z-index: 1; /* Nivel de capa inferior */
+        }
+
+        /* El cuadrado azul pequeño */
+        .azul {
+            width: 160px;
+            height: 160px;
+            background-color: #0099ff; /* Un azul similar al de la imagen (Dodger Blue) */
+            top: 150px;  /* Distancia desde arriba */
+            left: 150px; /* Distancia desde la izquierda */
+            z-index: 2; /* Nivel de capa superior (para que tape al rojo) */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lienzo">
+        <div class="cuadrado rojo"></div>
+        <div class="cuadrado azul"></div>
+    </div>
+
+</body>
+</html>
